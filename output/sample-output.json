@@ -1,0 +1,105 @@
+{
+  "source_file": "c:\\Users\\USER\\OneDrive\\Documents\\school work\\alu-regex-data-extraction_-benithaAnny-\\input\\raw-text.txt",
+  "extraction_results": {
+    "emails": {
+      "all": [
+        "admissions@alueducation.com",
+        "si-support@si.alueducation.com",
+        "alumni.connect@alumni.alueducation.com",
+        "prof.johndoe@alueducation.com",
+        "jane.smith@gmail.com",
+        "bob.k@university.edu",
+        "alice.w@company.co.uk",
+        "applications@alueducation.com",
+        "finance@alueducation.com",
+        "network@alumni.alueducation.com"
+      ],
+      "alu_official": [
+        "admissions@alueducation.com",
+        "prof.johndoe@alueducation.com",
+        "applications@alueducation.com",
+        "finance@alueducation.com"
+      ],
+      "alu_alumni": [
+        "alumni.connect@alumni.alueducation.com",
+        "network@alumni.alueducation.com"
+      ],
+      "alu_si": [
+        "si-support@si.alueducation.com"
+      ],
+      "external": [
+        "jane.smith@gmail.com",
+        "bob.k@university.edu",
+        "alice.w@company.co.uk"
+      ],
+      "total": 10
+    },
+    "phones": {
+      "matches": [
+        "+250 788 123 456",
+        "+254-701-2345",
+        "+234 802 345 6789",
+        "+27 11 234 5678",
+        "555-867-5309",
+        "+44 20 7946 0958",
+        "4111 1111 1111 1111",
+        "5500-0000-0000-0004",
+        "4012-8888-8888-1881",
+        "+250 789 000 111",
+        "+250 788 111 222"
+      ],
+      "total": 11
+    },
+    "credit_cards": {
+      "matches": [
+        {
+          "number": "4111 1111 1111 1111",
+          "type": "Visa"
+        },
+        {
+          "number": "5500-0000-0000-0004",
+          "type": "MasterCard"
+        },
+        {
+          "number": "3714 496353 98431",
+          "type": "American Express"
+        },
+        {
+          "number": "6011111111111117",
+          "type": "Discover"
+        },
+        {
+          "number": "4012-8888-8888-1881",
+          "type": "Visa"
+        }
+      ],
+      "total": 5
+    },
+    "currency": {
+      "matches": [
+        "$15,000.00",
+        "$7,500",
+        "$3,250.50",
+        "USD 120.00",
+        "$1,234,567.89",
+        "$987,654.32",
+        "$246,913.57",
+        "$0.99",
+        "$50,000",
+        "$4,500.00",
+        "$250"
+      ],
+      "total": 11
+    }
+  },
+  "summary": {
+    "total_emails": 10,
+    "alu_official_emails": 4,
+    "alu_alumni_emails": 2,
+    "alu_si_emails": 1,
+    "external_emails": 3,
+    "total_phones": 11,
+    "total_credit_cards": 5,
+    "total_currency": 11
+  }
+}

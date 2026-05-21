@@ -1,0 +1,83 @@
+===========================================================
+  ALU REGEX DATA EXTRACTION - SAMPLE INPUT TEXT
+===========================================================
+
+--- SECTION 1: Contact Information ---
+
+Please reach out to our admissions team at admissions@alueducation.com or
+visit our campus. You can also contact the Student Innovations lab at
+si-support@si.alueducation.com for tech-related queries.
+
+Alumni network coordinator: alumni.connect@alumni.alueducation.com
+Faculty contact: prof.johndoe@alueducation.com
+
+External partners:
+  - Dr. Jane Smith: jane.smith@gmail.com
+  - Mr. Bob K: bob.k@university.edu
+  - Ms. Alice W: alice.w@company.co.uk
+  - Invalid entry: not-an-email@@domain.com
+  - Another invalid: @nodomain
+
+--- SECTION 2: Phone Numbers ---
+
+Rwanda Campus:     +250 788 123 456
+US Admissions:     +1 (800) 555-0199
+Kenya Office:      +254-701-234567
+Nigeria Contact:   +234 802 345 6789
+SA Partner:        +27 11 234 5678
+Local (US):        555-867-5309
+Another local:     (415) 123-4567
+International:     +44 20 7946 0958
+Invalid number:    123
+
+--- SECTION 3: Credit Card Numbers ---
+
+Test Visa card:          4111 1111 1111 1111
+MasterCard sample:       5500-0000-0000-0004
+Amex test number:        3714 496353 98431
+Discover test:           6011111111111117
+Another Visa:            4012-8888-8888-1881
+Invalid (too short):     1234 5678
+Invalid (letters):       4111-XXXX-1111-1111
+
+--- SECTION 4: Currency Amounts ---
+
+Tuition fees for the 2025 intake:
+  - Full program: $15,000.00
+  - Semester 1:   $7,500
+  - Scholarship:  $3,250.50
+  - Lab fee:      USD 120.00
+
+Budget report highlights:
+  Revenue:        $1,234,567.89
+  Expenses:       $987,654.32
+  Net profit:     $246,913.57
+  Petty cash:     $0.99
+  Large grant:    $50,000
+
+Invalid amounts:
+  - No symbol:    15000
+  - Just a sign:  $
+
+--- SECTION 5: Mixed Real-World Paragraph ---
+
+Dear Applicant,
+
+Thank you for your interest in ALU. Please send your documents to
+applications@alueducation.com by the deadline. For financial aid queries,
+contact finance@alueducation.com or call +250 789 000 111.
+
+Your scholarship award is $4,500.00. Please confirm receipt by replying to
+this email. Your student ID payment of $250 can be made via card ending in
+4111 1111 1111 1111.
+
+For alumni events, email network@alumni.alueducation.com or call
++1 (212) 555-0147.
+
+Warm regards,
+ALU Admissions Team
+admissions@alueducation.com | +250 788 111 222
+
+===========================================================
+END OF SAMPLE INPUT
+===========================================================
