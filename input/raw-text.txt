@@ -1,6 +1,6 @@
-===========================================================
+
   ALU REGEX DATA EXTRACTION - SAMPLE INPUT TEXT
-===========================================================
+
 
 --- SECTION 1: Contact Information ---
 
@@ -78,6 +78,6 @@ Warm regards,
 ALU Admissions Team
 admissions@alueducation.com | +250 788 111 222
 
-===========================================================
+
 END OF SAMPLE INPUT
-===========================================================
+
